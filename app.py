@@ -305,7 +305,27 @@ async def home():
                     </div>
                     <div class="step-item">
                         <div class="step-num">2</div>
-                        
+                        <div class="step-content">
+                            <h3>Connect the Sandbox</h3>
+                            <p>Send the join code (e.g. <code>join choice-pattern</code>) from your phone to your Twilio WhatsApp number.</p>
+                        </div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-num">3</div>
+                        <div class="step-content">
+                            <h3>Chat with AI</h3>
+                            <p>Send a message like <code>hi</code> or <code>menu</code> to start navigating the chatbot services.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-logo">
+                Designed & Developed by <span>Team Samay</span>
+            </div>
+        </div>
+    </div>
+
     <script>
         const currentOrigin = window.location.origin;
         document.getElementById('webhookUrl').innerText = `${currentOrigin}/whatsapp`;
